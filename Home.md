@@ -1,8 +1,11 @@
 Welcome to the WebCrawler wiki!
 
 * Building WebCrawler
+
      mvn package
+
 * Running WebCrawler
+
      java -jar WebCrawler.java [YEAR] [Months] [folder]
   Options
   * YEAR - It will be the year number in YYYY format, by default it is 2016
